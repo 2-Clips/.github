@@ -2,6 +2,7 @@
 
 > 강의도 숏폼 시대, 1분이면 OK! > 대학 강의를 인스타그램/틱톡처럼 소비하는 차세대 숏폼 에듀테크 플랫폼
 
+## 🏆 해당 작품은 한이음 드림업 공모전 장려상 수상작입니다. 
 
 ## 📖 프로젝트 소개 (Introduction)
 
@@ -118,14 +119,13 @@ E-Clips의 핵심인 강의 숏폼 자동화 과정은 다음과 같습니다.
 
 ## 👨‍💻 팀원 소개 (Contributors)
 
-| 이름   | 역할                  | 주요 기술                  | 이메일                   |
-| ------ | --------------------- | -------------------------- | ------------------------ |
-| 홍성환 | Team Leader, Frontend | React, Java, Kotlin        | hklove1212@naver.com     |
-| 이한준 | Backend Developer     | Python, Spring Boot        | hanjun5559@naver.com     |
-| 이석우 | Backend / AI          | Java, Python               | swlee622@naver.com       |
-| 김건우 | Frontend / AI         | Python, Mobile/Web FE      | riven5124@hansung.ac.kr  |
-| 양다원 | Mobile Frontend       | React Native, Java         | yang20401@naver.com      |
+| 이름   | 역할                           | 주요 기술                  | 이메일                   |
+| ------ | ------------------------------ | -------------------------- | ------------------------ |
+| 양다원 | Team Leader, Mobile Frontend   | React Native, Java         | yang20401@naver.com      |
+| 홍성환 | Team Leader, Frontend          | React, Java, Kotlin        | hklove1212@naver.com     |
+| 이한준 | Backend Developer              | Python, Spring Boot        | hanjun5559@naver.com     |
+| 이석우 | Backend / AI                   | Java, Python               | swlee622@naver.com       |
+| 김건우 | Frontend / AI                  | Python, Mobile/Web FE      | riven5124@hansung.ac.kr  |
 
-**지도교수**: 한성대학교 컴퓨터공학과 허준영 교수님
 
 This project was developed for the 2025 Hanium Dream Up Competition.
