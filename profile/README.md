@@ -122,7 +122,7 @@ E-Clips의 핵심인 강의 숏폼 자동화 과정은 다음과 같습니다.
 | 이름   | 역할                           | 주요 기술                  | 이메일                   |
 | ------ | ------------------------------ | -------------------------- | ------------------------ |
 | 양다원 | Team Leader, Mobile Frontend   | React Native, Java         | yang20401@naver.com      |
-| 홍성환 | Team Leader, Frontend          | React, Java, Kotlin        | hklove1212@naver.com     |
+| 홍성환 | Frontend                       | React, Java, Kotlin        | hklove1212@naver.com     |
 | 이한준 | Backend Developer              | Python, Spring Boot        | hanjun5559@naver.com     |
 | 이석우 | Backend / AI                   | Java, Python               | swlee622@naver.com       |
 | 김건우 | Frontend / AI                  | Python, Mobile/Web FE      | riven5124@hansung.ac.kr  |
