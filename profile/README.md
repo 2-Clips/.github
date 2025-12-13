@@ -127,5 +127,9 @@ E-Clips의 핵심인 강의 숏폼 자동화 과정은 다음과 같습니다.
 | 이석우 | Backend / AI                   | Java, Python               | swlee622@naver.com       |
 | 김건우 | Frontend / AI                  | Python, Mobile/Web FE      | riven5124@hansung.ac.kr  |
 
+<br />
+
+<img width="50%" height="50%" alt="포스터" src="https://github.com/user-attachments/assets/3e041c1c-e4a6-4ec7-afb4-1d439c7669c5" />
+
 
 This project was developed for the 2025 Hanium Dream Up Competition.
